@@ -1,7 +1,6 @@
 ---
 name: writing-mcp
 description: Use when building MCP servers with Python FastMCP SDK, adding tools/resources/prompts to an MCP server, or scaffolding a new MCP project
-disable-model-invocation: true
 ---
 
 # Building MCP Servers with FastMCP
